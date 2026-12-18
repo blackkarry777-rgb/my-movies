@@ -1,0 +1,168 @@
+
+/* Загальні налаштування */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #101018;
+    color: white;
+    line-height: 1.6;
+}
+
+/* Шапка сайту */
+header {
+    background: linear-gradient(135deg, #542b91, #17172e);
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    color: #dddddd;
+}
+
+/* Навігація */
+nav {
+    background-color: #1d1d2e;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c49aff;
+}
+
+/* Основна частина */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    padding: 35px 0;
+    scroll-margin-top: 15px;
+}
+
+section h2 {
+    font-size: 28px;
+    color: #c49aff;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #7042a5;
+    padding-bottom: 10px;
+}
+
+/* Контейнер карток */
+.movie-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Картка фільму */
+.movie-card {
+    background: linear-gradient(145deg, #292941, #1b1b2c);
+    width: 260px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(139, 92, 246, 0.35);
+}
+
+/* Зображення фільмів */
+.movie-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.movie-card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+.movie-card p {
+    font-size: 15px;
+    color: #dddddd;
+}
+
+.movie-card .year {
+    color: #c49aff;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Посилання для повернення */
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    color: #c49aff;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+/* Підвал сайту */
+footer {
+    background-color: #1d1d2e;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    color: #cccccc;
+}
+
+/* Адаптація для планшетів */
+@media (max-width: 900px) {
+    .movie-card {
+        width: 45%;
+    }
+}
+
+/* Адаптація для телефонів */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .movie-card {
+        width: 100%;
+    }
+}
